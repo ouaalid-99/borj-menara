@@ -1,0 +1,178 @@
+
+.contact-section {
+  padding: 100px 8%;
+  background: #f4f0e8;
+  color: #101e30;
+}
+
+.contact-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 55px;
+}
+
+.contact-header span {
+  color: #c5a46d;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.contact-header h1 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.contact-header p {
+  color: #68717c;
+  line-height: 1.7;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 45px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.contact-info {
+  background: #101e30;
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.contact-info h2 {
+  font-size: 30px;
+  line-height: 1.4;
+}
+
+.contact-info > p {
+  color: #c4cbd3;
+  line-height: 1.8;
+  margin: 20px 0 30px;
+}
+
+.whatsapp-button {
+  display: inline-block;
+  background: #25d366;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  margin-bottom: 30px;
+  transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+  background: #1da851;
+  transform: translateY(-3px);
+}
+
+.contact-detail {
+  border-top: 1px solid #344253;
+  padding-top: 20px;
+  margin-top: 15px;
+}
+
+.contact-detail strong {
+  color: #c5a46d;
+}
+
+.contact-detail p {
+  color: #e0e4e8;
+}
+
+.contact-form {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px rgba(16, 30, 48, 0.07);
+}
+
+.contact-form h2 {
+  font-size: 27px;
+  margin-top: 0;
+}
+
+.contact-form > p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #e1e1e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+  background: white;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #c5a46d;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 16px;
+  background: #101e30;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #c5a46d;
+  color: #101e30;
+}
+
+@media (max-width: 850px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-header h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 550px) {
+  .contact-section {
+    padding: 70px 5%;
+  }
+
+  .contact-info,
+  .contact-form {
+    padding: 25px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
