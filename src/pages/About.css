@@ -1,0 +1,427 @@
+
+/* ==============================
+   ABOUT PAGE - BORJ MENARA
+============================== */
+
+.about-page {
+  background: #f4f0e8;
+  color: #252a30;
+}
+
+/* HERO */
+
+.about-hero {
+  position: relative;
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  padding: 80px 9%;
+  background:
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab")
+    center 45% / cover no-repeat;
+  color: white;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(16, 30, 48, 0.96),
+    rgba(16, 30, 48, 0.48)
+  );
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 750px;
+}
+
+.about-hero-content > span {
+  color: #c5a46d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.about-hero h1 {
+  color: white;
+  font-size: clamp(42px, 6vw, 70px);
+  line-height: 1.15;
+  margin: 25px 0;
+}
+
+.about-hero h1 em {
+  color: #c5a46d;
+  font-style: normal;
+}
+
+.about-hero-content > p {
+  color: #e2e5e9;
+  max-width: 550px;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.about-breadcrumb {
+  margin-top: 35px;
+  color: #d5d8dd;
+  font-size: 12px;
+}
+
+.about-breadcrumb span {
+  color: #c5a46d;
+  margin: 0 10px;
+}
+
+/* INTRODUCTION */
+
+.about-introduction {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+  padding: 110px 9%;
+}
+
+.about-intro-image {
+  position: relative;
+}
+
+.about-intro-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.experience-card {
+  position: absolute;
+  right: -25px;
+  bottom: 35px;
+  background: #101e30;
+  color: white;
+  padding: 25px;
+  width: 190px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-bottom: 4px solid #c5a46d;
+}
+
+.experience-card strong {
+  font-size: 45px;
+  color: #c5a46d;
+}
+
+.experience-card span {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.section-eyebrow {
+  color: #a98750;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.about-intro-content h2,
+.experience-content h2,
+.values-heading h2,
+.sectors-content h2 {
+  color: #101e30;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.about-intro-content p,
+.experience-content p {
+  color: #656970;
+  line-height: 1.9;
+  margin-bottom: 17px;
+  font-size: 15px;
+}
+
+.about-discover {
+  display: inline-block;
+  margin-top: 15px;
+  color: #101e30;
+  font-weight: 700;
+  border-bottom: 1px solid #c5a46d;
+  padding-bottom: 9px;
+}
+
+.about-discover span {
+  color: #a98750;
+  margin-left: 10px;
+}
+
+/* EXPERIENCE */
+
+.about-experience {
+  background: #101e30;
+  color: white;
+  padding: 100px 9%;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.experience-content h2 {
+  color: white;
+}
+
+.experience-content p {
+  color: #c4cad2;
+}
+
+.experience-number {
+  text-align: center;
+  border-left: 1px solid rgba(255,255,255,0.2);
+  padding: 25px;
+}
+
+.experience-number strong {
+  display: block;
+  color: #c5a46d;
+  font-size: clamp(75px, 10vw, 115px);
+  line-height: 1;
+}
+
+.experience-number > span {
+  display: block;
+  margin-top: 15px;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.experience-line {
+  width: 55px;
+  height: 2px;
+  background: #c5a46d;
+  margin: 25px auto;
+}
+
+.experience-number p {
+  color: #c4cad2;
+  font-size: 13px;
+}
+
+/* VALUES */
+
+.about-values {
+  padding: 110px 9%;
+}
+
+.values-heading {
+  max-width: 600px;
+  margin-bottom: 55px;
+}
+
+.values-heading > p {
+  color: #656970;
+  line-height: 1.8;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.value-card {
+  position: relative;
+  min-height: 270px;
+  background: white;
+  padding: 30px 25px;
+  border-bottom: 3px solid transparent;
+  transition: 0.3s;
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+  border-color: #c5a46d;
+  box-shadow: 0 15px 35px rgba(16,30,48,0.08);
+}
+
+.value-number {
+  color: #c5a46d;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.value-card h3 {
+  color: #101e30;
+  font-size: 22px;
+  margin: 35px 0 15px;
+}
+
+.value-card p {
+  color: #73777d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.value-arrow {
+  position: absolute;
+  bottom: 22px;
+  right: 23px;
+  color: #c5a46d;
+}
+
+/* PUBLIC & PRIVATE SECTORS */
+
+.about-sectors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+}
+
+.sectors-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 550px;
+  object-fit: cover;
+}
+
+.sectors-content {
+  padding: 85px 10%;
+}
+
+.sector-item {
+  display: flex;
+  gap: 25px;
+  padding: 25px 0;
+  border-bottom: 1px solid #e7e2d9;
+}
+
+.sector-item > span {
+  color: #b08d52;
+  font-weight: 800;
+}
+
+.sector-item h3 {
+  color: #101e30;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.sector-item p {
+  color: #73777d;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* CTA */
+
+.about-cta {
+  text-align: center;
+  background: #101e30;
+  color: white;
+  padding: 100px 8%;
+}
+
+.about-cta > span {
+  color: #c5a46d;
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.about-cta h2 {
+  color: white;
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.2;
+  margin: 25px 0;
+}
+
+.about-cta p {
+  color: #c4cad2;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.about-cta a {
+  display: inline-block;
+  background: #c5a46d;
+  color: #101e30;
+  padding: 16px 28px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.about-cta a:hover {
+  background: white;
+  transform: translateY(-4px);
+}
+
+.about-cta a span {
+  margin-left: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .about-introduction {
+    gap: 50px;
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 430px;
+    padding: 65px 7%;
+  }
+
+  .about-introduction,
+  .about-experience,
+  .about-sectors {
+    grid-template-columns: 1fr;
+  }
+
+  .about-introduction,
+  .about-values {
+    padding: 75px 7%;
+  }
+
+  .about-intro-image img {
+    height: 350px;
+  }
+
+  .experience-card {
+    right: 0;
+  }
+
+  .about-experience {
+    padding: 75px 7%;
+    gap: 40px;
+  }
+
+  .experience-number {
+    border-left: none;
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sectors-image img {
+    min-height: 350px;
+  }
+
+  .sectors-content {
+    padding: 65px 7%;
+  }
+
+  .about-cta {
+    padding: 75px 7%;
+  }
+}

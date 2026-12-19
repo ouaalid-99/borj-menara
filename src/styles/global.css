@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #29313a;
+  background: #f7f5f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --navy: #142438;
+  --navy-deep: #0d1b2b;
+  --gold: #c5a46d;
+  --gold-dark: #a98750;
+  --cream: #f7f5f0;
+  --paper: #fff;
+  --ink: #29313a;
+  --muted: #68727d;
+  --line: #e5e0d6;
+  --container: 1240px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+body { margin: 0; min-width: 320px; }
+body, button, input, select, textarea { font-family: 'DM Sans', sans-serif; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+main { width: 100%; overflow: hidden; }
+section { scroll-margin-top: 86px; }
+h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+p { margin-top: 0; }
+::selection { background: rgba(197, 164, 109, .28); color: var(--navy); }
+
+.section-eyebrow {
+  display: inline-block;
+  color: var(--gold-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
